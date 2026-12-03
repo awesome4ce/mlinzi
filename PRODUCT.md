@@ -25,7 +25,7 @@ Other wearables give people numbers. Moyo gives them a Kenyan nurse and doctor w
 ## Operating Context
 
 - Presented live at Week 10: one presenter clicks through on a projector while talking, so the demo must read from the back of a room and run on cue.
-- Deployed at https://mlinzi-seven.vercel.app from the `awesome4ce/mlinzi` repo; Ethan Seung and Steven Diaz both edit it.
+- Deployed at https://moyo-care.vercel.app from the `awesome4ce/mlinzi` repo; Ethan Seung and Steven Diaz both edit it.
 - Submitted alongside a written paper that reuses the competitive analysis.
 
 ## Capabilities and Constraints
