@@ -31,10 +31,10 @@ Other wearables give people numbers. Moyo gives them a Kenyan nurse and doctor w
 ## Capabilities and Constraints
 
 - Single static `index.html` (HTML, CSS, vanilla JS), no build step, deployed by Vercel on push to `main`.
-- Live scenarios are binding: rising blood pressure, irregular heart rhythm, and poor sleep/stress. Running one updates the member app, the care team console, and the insurer view together. The BP scenario pauses for a home-cuff confirmation before the nurse acts.
-- Blood pressure from the band is a trend only; clinical decisions use the home BP cuff in the kit and a doctor. The band makes no diagnostic claims.
-- Insurers see group-level, de-identified data. Members may opt in to individual sharing, used only for care pre-approval and discounts, never to raise an individual's premium or deny cover (Kenya Data Protection Act 2019 treats health data as sensitive).
-- Pricing (illustrative): Moyo KES 3,900/month (band, cuff, AI, nurse calls); Moyo Plus KES 9,500/month (adds doctor escalation, quarterly check-up, two family members). Insurer discount up to 15% with record sharing.
+- Live scenarios are binding: rising blood pressure, irregular heart rhythm, and poor sleep/stress. Running one updates the member app, the care team console, and the insurer view together. The BP scenario starts from a rise in resting heart rate; the nurse asks for a home-cuff reading, which the demo takes automatically before the nurse acts.
+- The band tracks heart rhythm, resting heart rate, HRV, SpO2, sleep and skin temperature (per the final paper). It does not measure blood pressure or diagnose; rhythm detection is licensed from a certified vendor and doctors make every diagnosis.
+- Insurers see group-level, de-identified data. Members may opt in to individual sharing, used only for faster care approval, never to raise an individual's premium or deny cover (Kenya Data Protection Act 2019 treats health data as sensitive).
+- Pricing (from the final paper): Consumer KES 30,000/year (about KES 2,500/month), wearable, monitoring, nurse calls, doctor referrals and courier shipping included. Insurer bundle KES 1,800/member/month wholesale inside top-tier plans. Costs: KES 7,800 per band plus about KES 673/member/month.
 - Expansion path: Kenya first, then other African markets, then a cheaper middle-class tier as data lowers costs.
 - Not binding: the current four-tab structure, the shield logo, and the current visual style.
 
