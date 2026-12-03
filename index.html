@@ -89,7 +89,7 @@ kbd{font-family:var(--f-mono);font-size:11px;line-height:1;padding:3px 5px;borde
 /* member phone */
 .phone-col{display:flex;justify-content:center;align-items:flex-start;min-width:0}
 .phone{width:100%;max-width:304px;background:linear-gradient(160deg,#2A2624,#151312);border:1px solid rgba(255,245,240,.1);border-radius:46px;padding:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 40px 80px -40px rgba(255,92,77,.28),0 30px 60px -30px rgba(0,0,0,.9)}
-.screen{position:relative;background:var(--bg-2);border-radius:38px;padding:10px 14px 8px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.screen{position:relative;background:var(--bg-2);border-radius:38px;padding:10px 14px 8px;display:flex;flex-direction:column;gap:8px;overflow:hidden;height:548px}
 .screen::before{content:"";position:absolute;top:9px;left:50%;width:80px;height:22px;margin-left:-40px;border-radius:99px;background:#000}
 .screen::after{content:"";display:block;width:100px;height:4px;border-radius:2px;background:rgba(255,245,240,.25);margin:2px auto 0}
 .sbar{display:flex;justify-content:space-between;align-items:center;height:22px;padding:0 8px;font-size:12px;font-weight:600;color:var(--fg)}
@@ -110,7 +110,7 @@ canvas{display:block;width:100%;height:48px;margin-top:3px}
 .metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .metric{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:9px 11px;min-width:0;transition:border-color .3s,background .3s}
 .metric b{display:block;font-family:var(--f-num);font-variant-numeric:tabular-nums;font-size:19px;font-weight:500;letter-spacing:-.03em;line-height:1.25;transition:color .3s}
-.metric small{display:block;font-size:11px;color:var(--muted);line-height:1.3}
+.metric small{display:block;font-size:11px;color:var(--muted);line-height:1.3;height:2.6em;overflow:hidden}
 .metric.flag{border-color:var(--brand-line);background:linear-gradient(180deg,var(--brand-soft),transparent),var(--panel)}
 .metric.flag b{color:var(--brand)}
 .metric.flag small{color:var(--brand-2)}
